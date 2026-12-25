@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー | プリントぽん！</title>
+  <meta name="description" content="アプリ「プリントぽん！」のプライバシーポリシーです。">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="site-header-inner">
+      <a class="brand" href="index.html">
+        プリントぽん！
+        <span class="brand-sub">サポート・各種規約</span>
+      </a>
+      <nav class="nav" aria-label="メニュー">
+        <a href="index.html">サポート</a>
+        <a href="privacy.html" class="active">プライバシーポリシー</a>
+        <a href="terms.html">利用規約</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <article class="card">
+      <h1>プライバシーポリシー</h1>
+      <p class="meta">制定日：2026年12月25日 ／ 運営者：すんも</p>
+
+      <p>
+        すんも（以下「運営者」といいます）は、スマートフォン・タブレット向けアプリ「プリントぽん！」（以下「本アプリ」といいます）における利用者情報の取り扱いについて、以下のとおりプライバシーポリシー（以下「本ポリシー」といいます）を定めます。
+      </p>
+
+      <h2>1. 基本方針（端末内保存・会員登録不要）</h2>
+      <p>
+        本アプリは会員登録・ログイン機能を持たず、利用者が登録した書類画像、予定・タスク、家族プロフィール、時間割、各種設定等のデータは、すべて利用者の端末内（ローカルストレージ）にのみ保存されます。運営者が管理するサーバーへこれらの個人データを継続的に保存・収集することはありません。
+      </p>
+
+      <h2>2. 外部へ送信される情報と利用目的</h2>
+      <p>本アプリでは、以下の機能を利用する際にかぎり、必要な情報を外部サービスへ送信します。</p>
+
+      <table>
+        <thead>
+          <tr>
+            <th>機能・外部サービス</th>
+            <th>送信・取得される情報</th>
+            <th>利用目的・保存有無</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>AI解析機能</strong><br>Firebase Cloud Functions / Google Gemini API（Google LLC）</td>
+            <td>利用者が解析対象として選択した書類・時間割の画像データ、およびアプリ内で設定したカテゴリ名・種別名</td>
+            <td>文字・予定・時間割の構造化解析のため。運営者サーバーでは解析完了後に画像およびテキストを保存せず即時破棄します。</td>
+          </tr>
+          <tr>
+            <td><strong>不正利用防止</strong><br>Firebase App Check（Google Play Integrity / Apple App Attest）</td>
+            <td>アプリの正当性を検証するためのトークン情報</td>
+            <td>AI解析 API への不正アクセス防止のため。</td>
+          </tr>
+          <tr>
+            <td><strong>広告配信・同意管理</strong><br>Google AdMob / Google UMP / Apple ATT</td>
+            <td>広告識別子（IDFA / AAID 等）、IP アドレス、端末情報、広告の表示・操作に関する情報</td>
+            <td>バナー広告・リワード動画広告の配信および不正防止のため。対象地域および iOS 端末では同意確認ダイアログを表示し、利用者の選択を尊重します。</td>
+          </tr>
+          <tr>
+            <td><strong>アプリ内課金</strong><br>Google Play Billing / Apple App Store（StoreKit）</td>
+            <td>購入商品情報・決済トランザクション情報（各ストア基盤が処理）</td>
+            <td>AI解析チケットおよびバナー広告非表示パスの購入処理・付与のため。運営者はクレジットカード番号等の決済情報を取得・保持しません。</td>
+          </tr>
+          <tr>
+            <td><strong>日本の祝日情報取得</strong><br>内閣府公開 CSV</td>
+            <td>通信に伴う一般的なアクセス情報（個人を特定するデータは送信しません）</td>
+            <td>カレンダーおよびウィジェットへ最新の祝日を反映するため。</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>3. 端末権限の利用目的</h2>
+      <ul>
+        <li><strong>カメラ・写真ライブラリ</strong>：学校や園のお便り・時間割の撮影および画像取り込み、バックアップファイルの書き出し・読み込みのために使用します。</li>
+        <li><strong>通知</strong>：利用者が設定したタスク・予定のリマインダーを端末内のローカル通知でお知らせするために使用します。</li>
+        <li><strong>端末カレンダーへの書き込み</strong>：利用者がタスク詳細画面から「端末カレンダーへ登録」を実行した際のみ、OS 標準カレンダー登録画面へ予定情報を引き渡すために使用します。</li>
+      </ul>
+
+      <h2>4. 広告配信に関する設定・オプトアウト</h2>
+      <p>
+        本アプリは広告配信のために Google AdMob を利用しています。Google によるデータの使用およびパーソナライズ広告の設定については、以下の Google のポリシーをご確認ください。
+      </p>
+      <ul>
+        <li><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a></li>
+        <li><a href="https://policies.google.com/technologies/ads?hl=ja" target="_blank" rel="noopener noreferrer">Google の広告に関するポリシー</a></li>
+      </ul>
+      <p>
+        iOS 端末では端末の「設定」＞「プライバシーとセキュリティ」＞「トラッキング」から、Android 端末では「設定」＞「Google」＞「広告」から広告識別子の管理・リセットが可能です。
+      </p>
+
+      <h2>5. データの保管と削除</h2>
+      <p>
+        本アプリで作成したデータはすべて利用者の端末内に保存されています。アプリ内の削除操作、または本アプリのアンインストールを行うことで、端末内のデータを削除できます。
+      </p>
+
+      <h2>6. 未成年者の利用について</h2>
+      <p>
+        本アプリは主に保護者の方によるご家庭のプリント・予定管理を想定しています。未成年の方がアプリ内課金等を利用される場合は、必ず保護者の方の同意を得たうえでご利用ください。
+      </p>
+
+      <h2>7. プライバシーポリシーの変更</h2>
+      <p>
+        運営者は、法令の改正や本アプリの機能追加等に伴い、本ポリシーの内容を予告なく変更することがあります。変更後のプライバシーポリシーは、本ページに掲載した時点から効力を生じるものとします。
+      </p>
+
+      <h2>8. お問い合わせ</h2>
+      <p>
+        本ポリシーおよび利用者情報の取り扱いに関するお問い合わせは、以下のお問い合わせフォームよりご連絡ください。
+      </p>
+      <p>
+        <a class="cta-button" href="https://forms.gle/gbHYVjVeUkFY1zZL7" target="_blank" rel="noopener noreferrer">お問い合わせフォームを開く</a>
+      </p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-links">
+      <a href="index.html">サポート</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+      <a href="terms.html">利用規約</a>
+    </div>
+    <p>&copy; 2026 すんも / プリントぽん！</p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,276 @@
+:root {
+  --primary: #2E5A4C;
+  --primary-soft: #EEF5F2;
+  --accent: #D98A3C;
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --border: #E6E2D8;
+  --text: #242B28;
+  --text-sub: #64706B;
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic UI", "Meiryo", sans-serif;
+  background-color: var(--bg);
+  color: var(--text);
+  line-height: 1.75;
+  font-size: 15px;
+  -webkit-font-smoothing: antialiased;
+}
+
+.site-header {
+  background-color: var(--primary);
+  color: #FFFFFF;
+  padding: 20px 16px;
+}
+
+.site-header-inner {
+  max-width: 820px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.brand {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 19px;
+  letter-spacing: 0.02em;
+}
+
+.brand-sub {
+  display: block;
+  font-size: 12px;
+  font-weight: 400;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+.nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.nav a {
+  color: #FFFFFF;
+  text-decoration: none;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transition: background-color 0.15s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  background-color: rgba(255, 255, 255, 0.18);
+  border-color: #FFFFFF;
+}
+
+.container {
+  max-width: 820px;
+  margin: 24px auto 48px;
+  padding: 0 16px;
+}
+
+.card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px 22px;
+  margin-bottom: 20px;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 24px;
+  color: var(--primary);
+  line-height: 1.4;
+}
+
+h2 {
+  margin: 28px 0 10px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--primary-soft);
+  font-size: 18px;
+  color: var(--primary);
+  line-height: 1.4;
+}
+
+h2:first-child {
+  margin-top: 0;
+}
+
+h3 {
+  margin: 18px 0 6px;
+  font-size: 15px;
+  color: var(--text);
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+ul,
+ol {
+  margin: 0 0 14px;
+  padding-left: 22px;
+}
+
+li {
+  margin-bottom: 6px;
+}
+
+a {
+  color: var(--primary);
+}
+
+.meta {
+  font-size: 13px;
+  color: var(--text-sub);
+  margin-bottom: 18px;
+}
+
+.notice-box {
+  background-color: var(--primary-soft);
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  padding: 14px 16px;
+  margin: 16px 0;
+  font-size: 14px;
+}
+
+.cta-button {
+  display: inline-block;
+  background-color: var(--primary);
+  color: #FFFFFF;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 12px 22px;
+  border-radius: 10px;
+  transition: opacity 0.15s ease;
+}
+
+.cta-button:hover {
+  opacity: 0.9;
+}
+
+.cta-button-outline {
+  display: inline-block;
+  background-color: var(--surface);
+  color: var(--primary);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 10px 18px;
+  border: 1.5px solid var(--primary);
+  border-radius: 10px;
+  margin-right: 8px;
+  margin-bottom: 8px;
+}
+
+.cta-button-outline:hover {
+  background-color: var(--primary-soft);
+}
+
+.faq-item {
+  border-top: 1px solid var(--border);
+  padding: 14px 0;
+}
+
+.faq-item:first-of-type {
+  border-top: none;
+  padding-top: 4px;
+}
+
+.faq-q {
+  font-weight: 700;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.faq-a {
+  margin: 0;
+  color: var(--text);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 14px 0;
+  font-size: 14px;
+}
+
+th,
+td {
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  text-align: left;
+  vertical-align: top;
+}
+
+th {
+  background-color: var(--primary-soft);
+  color: var(--primary);
+  font-weight: 600;
+}
+
+.site-footer {
+  max-width: 820px;
+  margin: 0 auto 36px;
+  padding: 0 16px;
+  text-align: center;
+  font-size: 13px;
+  color: var(--text-sub);
+}
+
+.footer-links {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: var(--text-sub);
+  text-decoration: none;
+  margin: 0 10px;
+}
+
+.footer-links a:hover {
+  text-decoration: underline;
+  color: var(--primary);
+}
+
+@media (max-width: 600px) {
+  .card {
+    padding: 18px 16px;
+  }
+
+  h1 {
+    font-size: 21px;
+  }
+
+  h2 {
+    font-size: 17px;
+  }
+
+  th,
+  td {
+    padding: 8px;
+    font-size: 13px;
+  }
+}
